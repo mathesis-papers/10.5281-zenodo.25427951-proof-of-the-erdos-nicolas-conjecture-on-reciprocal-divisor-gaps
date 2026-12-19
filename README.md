@@ -5,13 +5,15 @@
 By splitting the divisors into two blocks we prove the conjecture of Erdős and Nicolas (1989, p. 390, after (7)) that for every n > 5040 the sum of reciprocal differences over all pairs of distinct positive divisors, counted once each, is less than the number of divisors. A positive semidefinite kernel controls the interaction between the blocks up to a short-range error. We determine all fourteen exceptions. The ratio to the divisor count is largest at 60, whereas the excess over that count is largest at 2520.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25427952](https://doi.org/10.5281/zenodo.25427952)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25427951](https://doi.org/10.5281/zenodo.25427951)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [erdos-nicolas-1989-divisor-difference-sum](https://mathesis-omega-research.apps.chrono-ai.fun/papers/erdos-nicolas-1989-divisor-difference-sum?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/erdos-nicolas-1989-divisor-difference-sum?version=2
+Haobo Ma, Wenlin Zhang (2026). Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps. Mathesis, version 2. https://doi.org/10.5281/zenodo.25427952
 
 ## Statement progress
 

@@ -1,6 +1,9 @@
 {
-  "doi": null,
-  "reading": {},
+  "doi": "10.5281/zenodo.25427952",
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps/",
