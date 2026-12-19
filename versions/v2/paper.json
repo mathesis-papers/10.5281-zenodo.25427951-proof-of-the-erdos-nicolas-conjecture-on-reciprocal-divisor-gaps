@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 78622,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "d3b4c7a2f7fc67b03c1da7db16d6201bcfa5231d9674a50c84098b503de57a6d",
+      "sha256": "d3b4c7a2f7fc67b03c1da7db16d6201bcfa5231d9674a50c84098b503de57a6d"
+    },
+    "source": {
+      "bytes": 8973,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "9b837ca9c87f689ddd897c89ae1977904ae987b927246ccc966868ca71bfcfbd",
+      "sha256": "9b837ca9c87f689ddd897c89ae1977904ae987b927246ccc966868ca71bfcfbd"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "By splitting the divisors into two blocks we prove the conjecture of Erdős and Nicolas (1989, p. 390, after (7)) that for every n > 5040 the sum of reciprocal differences over all pairs of distinct positive divisors, counted once each, is less than the number of divisors. A positive semidefinite kernel controls the interaction between the blocks up to a short-range error. We determine all fourteen exceptions. The ratio to the divisor count is largest at 60, whereas the excess over that count is largest at 2520.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Main.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 78622,
+      "sha256": "d3b4c7a2f7fc67b03c1da7db16d6201bcfa5231d9674a50c84098b503de57a6d",
+      "url": "/api/v1/collected-papers/erdos-nicolas-1989-divisor-difference-sum/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T19:57:39.893798475Z",
+    "record": "erdos-nicolas-1989-divisor-difference-sum",
+    "repository_name": "10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps",
+    "source": {
+      "bytes": 8973,
+      "sha256": "9b837ca9c87f689ddd897c89ae1977904ae987b927246ccc966868ca71bfcfbd",
+      "url": "/api/v1/collected-papers/erdos-nicolas-1989-divisor-difference-sum/files/source?version=2"
+    },
+    "title": "Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T19:57:39.893798475Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "erdos-nicolas-1989-divisor-difference-sum"
+  }
+}

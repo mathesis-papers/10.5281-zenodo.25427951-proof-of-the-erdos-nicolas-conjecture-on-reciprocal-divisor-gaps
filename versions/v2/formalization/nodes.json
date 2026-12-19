@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:erdos-nicolas-1989-divisor-difference-sum:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Main.lean"
+      },
+      "lineage": "collected:erdos-nicolas-1989-divisor-difference-sum:s1",
+      "macros": {
+        "\\EE": "\\mathcal E",
+        "\\HH": "\\widehat H"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "erdos-nicolas-1989-divisor-difference-sum",
+      "scope": "in_scope",
+      "statement": "For every positive integer $n$,\n\\[\n \\begin{cases}\n \\tau(n)<\\HH(n)<\\frac87\\tau(n)&\\text{if }n\\in\\EE,\\\\\n \\HH(n)<\\tau(n)&\\text{otherwise}.\n \\end{cases}\n\\]\nThus $5040$ is the last exception, and equality never occurs.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "erdos-nicolas-1989-divisor-difference-sum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:erdos-nicolas-1989-divisor-difference-sum:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Main.lean"
+      },
+      "lineage": "collected:erdos-nicolas-1989-divisor-difference-sum:s2",
+      "macros": {
+        "\\EE": "\\mathcal E",
+        "\\HH": "\\widehat H"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "erdos-nicolas-1989-divisor-difference-sum",
+      "scope": "in_scope",
+      "statement": "We have $\\HH(n)<\\tau(n)$ whenever\n\\begin{equation}\n G=a+1-b-ab/p-F>0,\\qquad\n G^2>4a(b+1/L)(b/p+1/L).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "erdos-nicolas-1989-divisor-difference-sum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:erdos-nicolas-1989-divisor-difference-sum:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Main.lean"
+      },
+      "lineage": "collected:erdos-nicolas-1989-divisor-difference-sum:s3",
+      "macros": {
+        "\\EE": "\\mathcal E",
+        "\\HH": "\\widehat H"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "erdos-nicolas-1989-divisor-difference-sum",
+      "scope": "in_scope",
+      "statement": "The list A330076 is complete. If $P_n,Q_n$ are the numerator and\npositive denominator in A330077 and A330078 \\cite{PQ}, then\n$P_n>\\tau(n)Q_n$ exactly on $\\EE$ and $P_n<\\tau(n)Q_n$ elsewhere.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "erdos-nicolas-1989-divisor-difference-sum"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:erdos-nicolas-1989-divisor-difference-sum:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "8966ca5362ce5b03a16fa74689bb21c4de43cfd0",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Main.lean"
+      },
+      "lineage": "collected:erdos-nicolas-1989-divisor-difference-sum:s4",
+      "macros": {
+        "\\EE": "\\mathcal E",
+        "\\HH": "\\widehat H"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "erdos-nicolas-1989-divisor-difference-sum",
+      "scope": "in_scope",
+      "statement": "The least such $B$ is\n\\[\n B(c)=\\max\\{0,\\ell_{2520}(c),\\ell_{360}(c),\\ell_{60}(c)\\}.\n\\]\nPut\n\\[\n \\alpha=\\frac{\\HH(2520)-\\HH(360)}{24},\\quad\n \\beta=\\frac{\\HH(360)-\\HH(60)}{12},\\quad\n \\gamma=\\frac{\\HH(60)}{12}.\n\\]\nEquality holds precisely at $2520$ on $[1,\\alpha]$, at $360$ on\n$[\\alpha,\\beta]$ and at $60$ on $[\\beta,\\gamma]$, including both\nvalues at each shared endpoint. For $c>\\gamma$ the bound is strict.\nIn particular $\\HH(n)/\\tau(n)$ has its unique maximum $\\gamma$ at\n$60$, and $\\HH(n)-\\tau(n)$ has its unique maximum at $2520$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps",
+      "toolchain": null,
+      "version": 2,
+      "work": "erdos-nicolas-1989-divisor-difference-sum"
+    }
+  ]
+}

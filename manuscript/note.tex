@@ -1,0 +1,309 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Divisors and positive definite kernels; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\HH}{\widehat H}
+\newcommand{\EE}{\mathcal E}
+\title{Proof of the Erd\H{o}s--Nicolas conjecture on\\ reciprocal divisor gaps}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+By splitting the divisors into two blocks we prove the conjecture of
+Erd\H{o}s and Nicolas \cite[p.~390, after (7)]{EN} that
+for every $n>5040$ the sum of reciprocal differences over all pairs of
+distinct positive divisors, counted once each, is less than the number
+of divisors. A positive semidefinite kernel controls the interaction
+between the blocks up to a short-range error. We determine all fourteen
+exceptions. The ratio to the divisor count is largest at $60$, whereas
+the excess over that count is largest at $2520$.
+\end{abstract}
+
+\section{The threshold}
+Write $D(n)=\{1=d_1<\cdots<d_{\tau(n)}=n\}$ for the positive divisors
+of an integer $n\ge1$, with $\tau(n)=|D(n)|$. The conjecture on
+p.~390 of \cite{EN} concerns the sum over all pairs
+\[
+ \HH(n)=\sum_{1\le i<j\le\tau(n)}\frac1{d_j-d_i}.
+\]
+The consecutive-gap sum $H(n)$ there has only $\tau(n)-1$ terms.
+Erd\H{o}s and Nicolas reported fourteen values with $\HH(n)>\tau(n)$.
+The list in \cite{OEIS} is
+\[
+ \EE=\{12,24,60,120,180,240,360,420,720,840,1260,1680,2520,5040\}.
+\]
+Tenenbaum \cite[Theorem~1, (2)]{T} proved
+$\HH(n)\ll\tau(n)^{1-c}\log\tau(n)\log\log(2\tau(n))$ for $n\ge2$
+with $c>5/83$. This gives the conjectured inequality for sufficiently
+large divisor counts. Even a fixed count occurs for arbitrarily large
+integers, as prime powers illustrate. Resta reports a check through
+$2\cdot10^{10}$ in \cite{OEIS}. To obtain an exact cutoff we induct on
+$n$. Since a quotient can be exceptional, we bound the excess as well.
+\begin{theorem}\label{main}
+For every positive integer $n$,
+\[
+ \begin{cases}
+ \tau(n)<\HH(n)<\frac87\tau(n)&\text{if }n\in\EE,\\
+ \HH(n)<\tau(n)&\text{otherwise}.
+ \end{cases}
+\]
+Thus $5040$ is the last exception, and equality never occurs.
+\end{theorem}
+
+\section{Two blocks of divisors}
+Let $n=p^am$, where $p$ is prime, $a\ge1$ and $p\nmid m$.
+Then $A=D(m)$ and $B=pD(n/p)$ partition $D(n)$, with sizes $t=\tau(m)$
+and $at$. Suppose both $\HH(m)/t$ and $\HH(n/p)/(at)$ are at most $b$.
+The pairs within the two blocks contribute at most $bt$ and $bat/p$,
+respectively, since dilation by $p$ multiplies every gap by $p$.
+
+For a positive integer $L$, let $K$ agree with $1/r$ beyond $L$ and
+with its tangent at $L$ on $[0,L]$. For $r>0$ the remainder is
+\[
+ K(r)=\begin{cases}2/L-r/L^2&r\le L,\\1/r&r>L,\end{cases}
+ \qquad w(r)=1/r-K(r)=\frac{(L-r)_+^2}{L^2r},
+\]
+where $x_+=\max(x,0)$ and $K(0)=2/L$.
+For $r\not\equiv0\pmod p$ put
+\[
+ f(r)=\sum_{k\in\mathbb Z} w(|r-kp|),\qquad
+ F\ \ge\ \frac1t\sum_{d\mid m}f(d).
+\]
+Only distances below $L$ contribute. Since $B\subset p\mathbb Z$, the
+total remainder for pairs across the blocks is at most $tF$.
+
+\begin{lemma}\label{test}
+We have $\HH(n)<\tau(n)$ whenever
+\begin{equation}\label{eq:test}
+ G=a+1-b-ab/p-F>0,\qquad
+ G^2>4a(b+1/L)(b/p+1/L).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The kernel $K(|x-y|)$ is positive semidefinite. Indeed,
+\[
+ K(r)=\int_L^\infty (u-r)_+\,\frac{2\,du}{u^3}
+\]
+by integration from $\max(L,r)$. Each tent measures the overlap of
+$[x,x+u]$ and $[y,y+u]$ for $r=|x-y|$, hence is a Gram kernel.
+Write $S(X,Y)=\sum_{x\in X,y\in Y}K(|x-y|)$. Counting the diagonal and
+both orders off it gives
+\[
+ S(A,A)\le 2t(b+1/L),\qquad S(B,B)\le 2at(b/p+1/L).
+\]
+Cauchy--Schwarz gives $S(A,B)^2\le S(A,A)S(B,B)$, so \eqref{eq:test}
+implies $S(A,B)<tG$. Adding the remainder and the internal sums
+gives $\HH(n)<t(G+F+b+ab/p)=(a+1)t$.
+\end{proof}
+
+\section{Removing large exponents and primes}
+For $b\ge1$ and $F\ge0$, the ratio
+$G/\sqrt a=(1-b/p)\sqrt a-(b+F-1)/\sqrt a$ increases with $a$
+when $p>b$. Thus a successful test persists for larger exponents.
+At fixed $L,b,F,a$, increasing $p$ also preserves the test.
+
+\paragraph{Exponents.}
+Take $F=\max_{1\le r<p}f(r)$. Each entry in the table gives
+$(a,L)$ at which \eqref{eq:test} holds.
+\[
+\begin{array}{c|ccccccccc}
+ b\backslash p&2&3&5&7&11&13&17&19,23&\ge29\\\hline
+ 8/7&(28,8)&(11,6)&(6,5)&(4,8)&(3,11)&(3,8)&(3,6)&(3,6)&(2,27)\\
+ 1&(18,7)&(8,6)&(5,4)&(4,4)&(3,5)&(3,5)&(2,18)&(2,14)&(2,14)
+\end{array}
+\]
+For $L<p$, $f(r)=w(r)+w(p-r)$ on $[1,p-1]$. This is convex
+since $w''(r)=2/r^3$ below $L$ and $w$ joins zero with derivative zero.
+Hence $F=w(1)$ throughout that range. It suffices to test the last
+range at $29$ in row one and all $p\ge19$ at $19$ in row two.
+For the individual entries one sums $w(g)$ for $1\le g<L$ once per
+sign with $\pm g\equiv r\bmod p$. For instance $p=2,L=8$ gives
+$F=2\sum_{g=1,3,5,7}w(g)=389/210$.
+
+\paragraph{Largest prime.}
+Suppose $p$ is largest and $p\ge107$. We may assume $m>1$.
+For a pure power, the $j$ earlier divisors below $p^j$ are each at
+distance at least $p^{j-1}\ge j$, whence $\HH(p^a)\le a$.
+Take $L=2p$ and put $s=\min_{k\in\mathbb Z}|r-kp|$.
+For $1\le s\le p/2$,
+\[
+ f(r)=\frac1s+\frac1{p-s}+\frac1{p+s}+\frac1{2p-s}-\frac3p.
+\]
+This convex function is symmetric about $p/2$ on $(0,p)$, so it
+decreases up to $p/2$. For $s=1,2,4$ the last three reciprocals sum
+to at most $(5/4+1+3/5)/p<3/p$, since $s\le p/5$.
+Consequently $f\le1$ everywhere, $f\le1/2$ away from $\pm1$, and
+$f\le1/4$ for $s\ge4$.
+
+Choose a prime $q\mid m$. The divisors of $m$ split into chains
+$d,dq,\ldots,dq^h$ with $q\nmid d$ and $q^h\Vert m$. Adjacent residues cannot
+both be $\pm1$ since $2\le q<p-1$. Partition each chain into pairs
+and at most one triple of successive terms. A pair averages at most
+$3/4$. In a triple with at most one $\pm1$ the average is at most
+$2/3$. Otherwise its ends are $\pm1$, so $q^2\equiv-1\bmod p$
+(the other sign would force $q\equiv\pm1$). The middle residue then
+has absolute representative at least $4$, since $p>3^2+1$.
+The average is at most $(2+1/4)/3=3/4$.
+
+Thus take $F=3/4$. At $a=1$ the difference of the two sides of the
+square test is
+\[
+ \frac{9p^2-6080p-1552}{784p^2}\quad(b=8/7),\qquad
+ \frac{p^2-104p-32}{16p^2}\quad(b=1).
+\]
+The numerators are positive and increasing from $677$ and $107$,
+respectively, and $G>0$ in each range.
+
+\section{Closing the induction}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Use strong induction, starting with the direct checks for $1\le n\le5040$.
+For $n>5040$ both quotients in Section~2 are smaller positive integers
+for every $p\mid n$. Thus $b=8/7$ works. By Section~3 we need only
+consider primes below $677$ and exponents below the first row thresholds.
+
+If some $n/p$ or $m$ belongs to $\EE$, then $n=pe$ or $n=p^ae$
+with $e\in\EE$ and, in the latter case, $p\nmid e$. Direct checks
+cover these values for the indicated primes and exponents.
+In all remaining cases we may use $b=1$ for every prime factor.
+Now the largest prime is below $107$ and the exponents at
+$2,3,5,7,11,13,17$ have respective upper bounds
+\[
+ (17,7,4,3,2,2,1).
+\]
+Every larger prime has exponent at most one. Two finite calculations
+complete the proof. We give the bounds used by the accompanying
+\texttt{verify.py}. Throughout, $Q=10^{10}$. For a direct check with
+$T$ divisors put $J=\sum_{i<j}\lfloor Q/(d_j-d_i)\rfloor$.
+Then $J\le Q\HH(n)\le J+\binom T2$. These endpoints give the strict
+comparisons in the theorem, including both bounds on $\EE$.
+
+\emph{Largest prime at most $17$.}
+Use the entire box of seven exponents, including zeros.
+In a subbox the lower and upper corners give integers $u,v$ with
+$u\mid n\mid v$. Thus $\HH(n)\le\HH(v)$ and $\tau(n)\ge\tau(u)$.
+For each divisor $x_i$ of $v$ in increasing order, group later divisors
+$x_{i+k}$ by $j\le k<2j$ for $j=1,2,4,\ldots$.
+Each such term contributes at most
+$\lceil Q/(x_{i+j}-x_i)\rceil$ to $Q\HH(v)$.
+Discard a subbox if this upper sum is below $Q\tau(u)$ or if $v\le5040$.
+Otherwise bisect a varying coordinate, using direct checks at singletons.
+
+\emph{Largest prime $19\le p<107$.}
+Write $n=pm$. Assign the exponents of primes below $p$ in increasing
+prime order. For a partial product $z$ and each $L=p,2p,3p$, keep
+\[
+ U_z(r)=\sum_{d\mid z}\lceil Q f(rd)\rceil\qquad(1\le r<p).
+\]
+Starting at $z=1$, adjoining $q^h$ for a new prime gives
+$U_{zq^h}(r)=\sum_{i=0}^h U_z(rq^i)$, with arguments reduced modulo $p$.
+For any completion $m=zy$ the factors are coprime. Averaging first over
+$d\mid z$ for each multiplier dividing $y$ shows that
+$F=\max_r U_z(r)/(Q\tau(z))$ suffices for every completion.
+Discard the branch if any length passes \eqref{eq:test} with $a=b=1$.
+Otherwise try every allowed next exponent, including zero, or check
+$n$ directly if the assignment is complete. All terminal comparisons
+succeed. These branches exhaust the possible factorizations.
+\end{proof}
+
+\section{Sharp bounds}
+\begin{corollary}\label{oe}
+The list A330076 is complete. If $P_n,Q_n$ are the numerator and
+positive denominator in A330077 and A330078 \cite{PQ}, then
+$P_n>\tau(n)Q_n$ exactly on $\EE$ and $P_n<\tau(n)Q_n$ elsewhere.
+\end{corollary}
+\begin{proof}
+The defining sums use $i<j$, so $P_n/Q_n=\HH(n)$. Multiply the
+inequalities of Theorem~\ref{main} by $Q_n$.
+\end{proof}
+
+For real $c\ge1$ let $\ell_n(c)=\HH(n)-c\tau(n)$. The largest
+positive excess is the least nonnegative $B$ such that
+$\HH(n)\le c\tau(n)+B$ for every $n$.
+\begin{corollary}\label{sharp}
+The least such $B$ is
+\[
+ B(c)=\max\{0,\ell_{2520}(c),\ell_{360}(c),\ell_{60}(c)\}.
+\]
+Put
+\[
+ \alpha=\frac{\HH(2520)-\HH(360)}{24},\quad
+ \beta=\frac{\HH(360)-\HH(60)}{12},\quad
+ \gamma=\frac{\HH(60)}{12}.
+\]
+Equality holds precisely at $2520$ on $[1,\alpha]$, at $360$ on
+$[\alpha,\beta]$ and at $60$ on $[\beta,\gamma]$, including both
+values at each shared endpoint. For $c>\gamma$ the bound is strict.
+In particular $\HH(n)/\tau(n)$ has its unique maximum $\gamma$ at
+$60$, and $\HH(n)-\tau(n)$ has its unique maximum at $2520$.
+\end{corollary}
+\begin{proof}
+Outside $\EE$, Theorem~\ref{main} gives $\ell_n(c)<0$. The divisor
+counts at $2520,360,60$ are $48,24,12$, so the successive lines meet
+at the indicated parameters, with the last meeting zero at $\gamma$.
+For clarity, the following are exact comparisons in
+\texttt{verify.py}. For each $e\in\EE$ sum $1/(y-x)$ over
+$x<y$ in $D(e)$ as fractions. This gives
+\[
+ 1.110<\alpha<1.111,\quad 1.122<\beta<1.123,\quad
+ 1.126<\gamma<1.127.
+\]
+At $1,\alpha,\beta,\gamma$ the sets of indices with largest
+$\ell_e$ are respectively $\{2520\}$, $\{2520,360\}$,
+$\{360,60\}$ and $\{60\}$. Differences of lines interpolate
+linearly between these tests. Beyond $\gamma$ all lines decrease
+strictly from nonpositive values.
+\end{proof}
+
+\paragraph{Formal scope.}
+In Lean, \href{https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Basic.lean}{\texttt{Basic.lean}} defines
+\texttt{hHat} by the same unordered sum and \texttt{Good} by the
+two cases of Theorem~\ref{main}.
+In \href{https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Classification.lean}{\texttt{Classification.lean}},
+\texttt{good\_of\_finite\_certificates} gives this classification
+from six finite assertions. The six proofs supplied in
+\href{https://github.com/the-omega-institute/trureturing/blob/8966ca5362ce5b03a16fa74689bb21c4de43cfd0/D5/S3/Arith/Divisors/ErdosNicolas/Main.lean}{\texttt{Main.lean}} discharge those hypotheses.
+There \texttt{erdos\_nicolas} states the unconditional inequality for
+$n>5040$. The integral representation and the finite subdivisions
+above give a separate argument. Corollary~\ref{oe} is a written
+deduction. Corollary~\ref{sharp} combines the classification with
+the rational comparisons and linear interpolation.
+
+\begin{thebibliography}{9}
+\bibitem{EN} P. Erd\H{o}s and J.-L. Nicolas,
+\href{https://users.renyi.hu/~p_erdos/1989-17.pdf}{On functions connected
+with prime divisors of an integer}, in R. A. Mollin (ed.),
+\emph{Number Theory and Applications}, NATO ASI Series C 265,
+Kluwer, 1989, pp.~381--391.
+\bibitem{T} G. Tenenbaum,
+\href{https://tenenb.perso.math.cnrs.fr/PPP/Hilbert.pdf}{Une in\'egalit\'e
+de Hilbert pour les diviseurs}, \emph{Indag. Math.} (N.S.) 2 (1991),
+105--114. \href{https://doi.org/10.1016/0019-3577(91)90046-A}{doi:10.1016/0019-3577(91)90046-A}.
+\bibitem{OEIS} A. Eldar, \href{https://oeis.org/A330076/internal}{OEIS A330076},
+revision 26, 12 May 2024, with G. Resta's comment of 1 December 2019.
+\bibitem{PQ} A. Eldar, OEIS
+\href{https://oeis.org/A330077/internal}{A330077} (revision 17) and
+\href{https://oeis.org/A330078/internal}{A330078} (revision 18),
+definitions and conjecture comments, 2 December 2019.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

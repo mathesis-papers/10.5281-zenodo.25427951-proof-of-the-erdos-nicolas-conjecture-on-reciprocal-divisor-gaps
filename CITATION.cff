@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Proof of the Erdős–Nicolas conjecture on reciprocal divisor gaps"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/erdos-nicolas-1989-divisor-difference-sum?version=2"
+license: "CC-BY-4.0"
